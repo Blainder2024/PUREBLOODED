@@ -42,6 +42,6 @@ Material:
     - _Float_1: 0.03
     - _Float_2: -0.15
     m_Colors:
-    - _Color_Sombra: {r: 0.6226415, g: 0.1262905, b: 0.59971493, a: 0}
+    - _Color_Sombra: {r: 1, g: 0.9009434, b: 0.99532014, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
